@@ -1,0 +1,73 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>In Stock — Blue Cave Smokeshop</title>
+  <meta name="description" content="Browse what's on the shelves at Blue Cave Smokeshop in San Ramon — glass, vapes, tobacco, hookah, and accessories.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Albert+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=11">
+</head>
+<body data-page="shop">
+  <div class="fda-bar">WARNING: This product contains nicotine. Nicotine is an addictive chemical.</div>
+  <nav class="nav" id="nav"></nav>
+
+  <header class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow">Updated by the shop</div>
+      <h1>On the shelves</h1>
+      <p>What's in the case and behind the counter right now. Stock moves fast — call <a href="tel:+19258200157" style="color: var(--glow)">(925) 820-0157</a> to hold something.</p>
+      <div style="margin-top: 20px"><span class="open-pill"><span class="dot"></span>…</span></div>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <div class="filters" id="filters"></div>
+      <div class="grid" id="shop-grid"></div>
+      <div style="margin-top: 44px; padding: 26px 30px; background: var(--cave); border: 1px solid var(--edge); border-radius: var(--radius); display: flex; justify-content: space-between; align-items: center; gap: 20px; flex-wrap: wrap;">
+        <div>
+          <strong style="font-family: var(--display); font-size: 20px;">Don't see what you want?</strong>
+          <p style="color: var(--mist); font-size: 15px; margin-top: 4px;">We special-order for customers every week. Pay in store at pickup.</p>
+        </div>
+        <a class="btn btn-glow" href="orders.html">Request it</a>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-inner">
+        <div class="foot-brand"><span>BLUE CAVE SMOKESHOP</span></div>
+        <div>2444 San Ramon Valley Blvd, San Ramon, CA · <a href="tel:+19258200157" style="color: var(--glow)">(925) 820-0157</a></div>
+      </div>
+      <p class="foot-legal">You must be 21 years of age or older to purchase tobacco or vapor products in California. Product availability and pricing shown are samples for demonstration purposes.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      const cats = ["All", ...new Set(PRODUCTS.map((p) => p.category))];
+      const filtersEl = document.getElementById("filters");
+      filtersEl.innerHTML = cats.map((c, i) =>
+        `<button class="chip${i === 0 ? " active" : ""}" data-cat="${c}">${c}</button>`).join("");
+      const apply = (cat) => {
+        renderProducts("shop-grid", cat === "All" ? PRODUCTS : PRODUCTS.filter((p) => p.category === cat));
+      };
+      filtersEl.addEventListener("click", (e) => {
+        const chip = e.target.closest(".chip");
+        if (!chip) return;
+        filtersEl.querySelectorAll(".chip").forEach((c) => c.classList.remove("active"));
+        chip.classList.add("active");
+        apply(chip.dataset.cat);
+      });
+      apply("All");
+    });
+  </script>
+  <div class="demo-tag">Concept demo — not the shop's official site</div>
+</body>
+</html>

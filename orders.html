@@ -1,0 +1,116 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Custom Orders — Blue Cave Smokeshop</title>
+  <meta name="description" content="Want something we don't carry? Blue Cave Smokeshop special-orders glass, vapes, and hookah gear — pay in store at pickup.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Albert+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=11">
+</head>
+<body data-page="orders">
+  <div class="fda-bar">WARNING: This product contains nicotine. Nicotine is an addictive chemical.</div>
+  <nav class="nav" id="nav"></nav>
+
+  <header class="page-hero">
+    <div class="wrap">
+      <div class="eyebrow">Special orders</div>
+      <h1>If we don't have it, we'll get it</h1>
+      <p>A specific piece, a flavor we're out of, a brand you saw online — tell us what you're after and we'll track it down. No payment online, ever: you pay in store when you pick it up.</p>
+    </div>
+  </header>
+
+  <section>
+    <div class="wrap">
+      <div class="steps">
+        <div class="step">
+          <div class="num">STEP 1</div>
+          <h3>Tell us what you want</h3>
+          <p>Describe it, link it, or name the brand. The more detail, the faster we find it.</p>
+        </div>
+        <div class="step">
+          <div class="num">STEP 2</div>
+          <h3>We track it down</h3>
+          <p>We check our distributors and text or call you with the price and arrival date.</p>
+        </div>
+        <div class="step">
+          <div class="num">STEP 3</div>
+          <h3>Pick up &amp; pay in store</h3>
+          <p>We hold it at the counter with your name on it. Pay when you pick it up — 21+ ID required.</p>
+        </div>
+      </div>
+
+      <div class="form-card" id="form-card">
+        <form id="order-form">
+          <div class="field-row">
+            <div class="field">
+              <label for="f-name">Your name</label>
+              <input id="f-name" type="text" placeholder="First name is fine" required>
+            </div>
+            <div class="field">
+              <label for="f-phone">Phone number</label>
+              <input id="f-phone" type="tel" placeholder="(925) 555-0123" required>
+            </div>
+          </div>
+          <div class="field-row">
+            <div class="field">
+              <label for="f-cat">What kind of item?</label>
+              <select id="f-cat">
+                <option>Glass / pieces</option>
+                <option>Vapes / disposables</option>
+                <option>Hookah / shisha</option>
+                <option>Tobacco</option>
+                <option>Accessories</option>
+                <option>Something else</option>
+              </select>
+            </div>
+            <div class="field">
+              <label for="f-contact">How should we reach you?</label>
+              <select id="f-contact">
+                <option>Text me</option>
+                <option>Call me</option>
+              </select>
+            </div>
+          </div>
+          <div class="field">
+            <label for="f-desc">What are you looking for?</label>
+            <textarea id="f-desc" placeholder="Brand, model, size, color — or paste a link to the exact one you want." required></textarea>
+          </div>
+          <button class="btn btn-glow" type="submit" style="width: 100%">Send the request</button>
+          <p style="font-size: 13px; color: var(--mist); margin-top: 14px; text-align: center;">No payment is taken online. We'll confirm price and availability before ordering anything.</p>
+        </form>
+        <div class="form-success" id="form-success">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="32" r="26"/><path d="M20 33l8 8 16-17"/></svg>
+          <h3>Request received</h3>
+          <p>We'll text you with the price and arrival date, usually within a day. Pay in store at pickup.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-inner">
+        <div class="foot-brand"><span>BLUE CAVE SMOKESHOP</span></div>
+        <div>2444 San Ramon Valley Blvd, San Ramon, CA · <a href="tel:+19258200157" style="color: var(--glow)">(925) 820-0157</a></div>
+      </div>
+      <p class="foot-legal">You must be 21 years of age or older to purchase tobacco or vapor products in California. This demo form does not send data anywhere — the live site delivers requests to the shop by text or email.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      document.getElementById("order-form").addEventListener("submit", (e) => {
+        e.preventDefault();
+        document.getElementById("order-form").style.display = "none";
+        document.getElementById("form-success").style.display = "block";
+      });
+    });
+  </script>
+  <div class="demo-tag">Concept demo — not the shop's official site</div>
+</body>
+</html>

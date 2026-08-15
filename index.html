@@ -1,0 +1,199 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Blue Cave Smokeshop — San Ramon, CA</title>
+  <meta name="description" content="San Ramon's smoke shop for glass, vapes, tobacco, and hookah. See what's in stock, request special orders, and visit us on San Ramon Valley Blvd.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Marcellus&family=Albert+Sans:wght@400;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="style.css?v=11">
+</head>
+<body data-page="home">
+  <div class="fda-bar">WARNING: This product contains nicotine. Nicotine is an addictive chemical.</div>
+  <nav class="nav" id="nav"></nav>
+
+  <header class="hero">
+    <div class="smoke" style="left:12%; bottom:-8%"></div>
+    <div class="smoke s2" style="right:10%; bottom:-4%"></div>
+    <div class="eyebrow">San Ramon Valley Blvd · Est. locally</div>
+    <div class="cave-scene" aria-hidden="true">
+      <svg viewBox="0 0 320 210" fill="none">
+        <defs>
+          <radialGradient id="mouth-glow" cx="50%" cy="100%" r="90%">
+            <stop offset="0%" stop-color="#4da3ff" stop-opacity="0.85"/>
+            <stop offset="45%" stop-color="#1d5eab" stop-opacity="0.55"/>
+            <stop offset="100%" stop-color="#04070c"/>
+          </radialGradient>
+        </defs>
+        <!-- smoke puffs (animate up from the mouth) -->
+        <g class="puff p1">
+          <circle cx="160" cy="96" r="13" fill="#8ec4ff"/>
+          <circle cx="147" cy="102" r="9" fill="#8ec4ff"/>
+          <circle cx="173" cy="102" r="9" fill="#8ec4ff"/>
+        </g>
+        <g class="puff p2">
+          <circle cx="160" cy="96" r="10" fill="#8ec4ff"/>
+          <circle cx="150" cy="101" r="7" fill="#8ec4ff"/>
+          <circle cx="170" cy="101" r="7" fill="#8ec4ff"/>
+        </g>
+        <g class="puff p3">
+          <circle cx="160" cy="96" r="7" fill="#8ec4ff"/>
+          <circle cx="152" cy="100" r="5" fill="#8ec4ff"/>
+          <circle cx="168" cy="100" r="5" fill="#8ec4ff"/>
+        </g>
+        <!-- cave mound -->
+        <path class="cave-rock" d="M22 196
+          C 26 148 44 106 78 80
+          C 108 57 132 50 160 50
+          C 188 50 214 58 242 80
+          C 276 106 294 148 298 196 Z"/>
+        <!-- rock detail cracks -->
+        <path class="cave-crack" d="M72 128 l10 4 l4 9 M242 118 l-4 10 l-9 4 M136 74 l8 6 l-2 9 M56 168 l11 3 M258 164 l-8 6"/>
+        <!-- cave mouth -->
+        <path d="M112 196 C 112 150 130 122 160 122 C 190 122 208 150 208 196 Z" fill="url(#mouth-glow)"/>
+        <path class="cave-mouth-rim" d="M112 196 C 112 150 130 122 160 122 C 190 122 208 150 208 196"/>
+        <!-- ground + pebbles -->
+        <path class="cave-ground" d="M6 196 H 314"/>
+        <circle class="cave-pebble" cx="94" cy="190" r="5"/>
+        <circle class="cave-pebble" cx="232" cy="191" r="4"/>
+        <circle class="cave-pebble" cx="248" cy="193" r="2.5"/>
+      </svg>
+    </div>
+    <h1>BLUE CAVE</h1>
+    <p class="sub">Glass, vapes, tobacco, and hookah — hand-picked, fairly priced, and stocked deep. If we don't have it, we'll get it for you.</p>
+    <div class="hero-cta">
+      <a class="btn btn-glow" href="shop.html">See what's in stock</a>
+      <a class="btn btn-ghost" href="orders.html">Request a special order</a>
+    </div>
+    <div><span class="open-pill"><span class="dot"></span>…</span></div>
+  </header>
+
+  <section id="featured">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">On the shelves</div>
+        <h2>Featured this week</h2>
+        <p>A few of the pieces and drops people are coming in for right now.</p>
+      </div>
+      <div class="grid" id="featured-grid"></div>
+      <div style="margin-top: 30px">
+        <a class="btn btn-ghost" href="shop.html">Browse the full shelf →</a>
+      </div>
+    </div>
+  </section>
+
+  <section id="why">
+    <div class="wrap">
+      <div class="section-head">
+        <div class="eyebrow">Why people come in</div>
+        <h2>More than a counter and a case</h2>
+      </div>
+      <div class="trio">
+        <div class="trio-card">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><ellipse cx="32" cy="16" rx="16" ry="6"/><path d="M16 16v10c0 3 7 6 16 6s16-3 16-6V16M20 34v10c0 3 5 5 12 5s12-2 12-5V34"/></svg>
+          <h3>Stocked deep</h3>
+          <p>Glass, disposables, pod kits, papers, hookah, and the accessories that go with them — including the drops other shops run out of.</p>
+        </div>
+        <div class="trio-card">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><circle cx="32" cy="24" r="10"/><path d="M12 54c2-11 10-16 20-16s18 5 20 16"/></svg>
+          <h3>Staff who know the shelf</h3>
+          <p>Ask questions. Compare pieces. Get an honest recommendation instead of a push toward the most expensive thing in the case.</p>
+        </div>
+        <div class="trio-card">
+          <svg viewBox="0 0 64 64" fill="none" stroke="currentColor" stroke-width="2.6" stroke-linecap="round" stroke-linejoin="round"><path d="M10 32h30M28 20l12 12-12 12M46 14v36"/></svg>
+          <h3>We'll order it for you</h3>
+          <p>Want something specific we don't carry? Tell us what it is — we'll source it, text you when it lands, and you pay at pickup.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="reviews">
+    <div class="wrap">
+      <div class="reviews-head">
+        <div class="section-head" style="margin-bottom: 0">
+          <div class="eyebrow">Word of mouth</div>
+          <h2>What the regulars say</h2>
+          <div class="yelp-line">
+            <span class="stars">★★★★★</span>
+            <span>38 reviews on</span>
+            <a href="https://www.yelp.com/biz/blue-cave-smokeshop-san-ramon" target="_blank" rel="noopener">Yelp</a>
+          </div>
+        </div>
+        <div class="rail-arrows">
+          <button class="rail-arrow" id="rail-prev" aria-label="Previous reviews">←</button>
+          <button class="rail-arrow" id="rail-next" aria-label="Next reviews">→</button>
+        </div>
+      </div>
+      <div style="height: 34px"></div>
+      <div class="rail-wrap">
+        <div class="rail" id="reviews-rail"></div>
+      </div>
+      <p class="rail-note">Demo preview — the live site pulls real reviews directly from Yelp.</p>
+    </div>
+  </section>
+
+  <section id="visit">
+    <div class="wrap visit-grid">
+      <div class="visit-info">
+        <div class="eyebrow">Come through</div>
+        <h2>Visit the cave</h2>
+        <div class="visit-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M20 10c0 6-8 12-8 12s-8-6-8-12a8 8 0 0 1 16 0Z"/><circle cx="12" cy="10" r="3"/></svg>
+          <div>
+            <strong>2444 San Ramon Valley Blvd</strong>
+            <span>San Ramon, CA 94583 · easy parking out front</span>
+          </div>
+        </div>
+        <div class="visit-line">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><path d="M22 16.9v3a2 2 0 0 1-2.2 2 19.8 19.8 0 0 1-8.6-3.1 19.5 19.5 0 0 1-6-6A19.8 19.8 0 0 1 2.1 4.2 2 2 0 0 1 4.1 2h3a2 2 0 0 1 2 1.7c.1 1 .4 2 .7 2.9a2 2 0 0 1-.5 2.1L8 10a16 16 0 0 0 6 6l1.3-1.3a2 2 0 0 1 2.1-.5c.9.3 1.9.6 2.9.7a2 2 0 0 1 1.7 2Z"/></svg>
+          <div>
+            <strong><a href="tel:+19258200157">(925) 820-0157</a></strong>
+            <span>Call ahead to check stock or ask about an order</span>
+          </div>
+        </div>
+        <div class="visit-line" style="border-bottom: 0">
+          <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.8" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></svg>
+          <div style="flex: 1">
+            <strong>Hours</strong>
+            <span class="open-pill" style="margin: 8px 0 4px"><span class="dot"></span>…</span>
+            <table class="hours-table"><tbody id="hours-body"></tbody></table>
+          </div>
+        </div>
+      </div>
+      <div class="map-frame">
+        <iframe
+          src="https://www.google.com/maps?q=Blue+Cave+Smokeshop,+2444+San+Ramon+Valley+Blvd,+San+Ramon,+CA+94583&output=embed"
+          loading="lazy" referrerpolicy="no-referrer-when-downgrade"
+          title="Map to Blue Cave Smokeshop"></iframe>
+      </div>
+    </div>
+  </section>
+
+  <footer>
+    <div class="wrap">
+      <div class="foot-inner">
+        <div class="foot-brand" id="foot-brand"><span>BLUE CAVE SMOKESHOP</span></div>
+        <div>2444 San Ramon Valley Blvd, San Ramon, CA · <a href="tel:+19258200157" style="color: var(--glow)">(925) 820-0157</a></div>
+      </div>
+      <p class="foot-legal">You must be 21 years of age or older to purchase tobacco or vapor products in California. Please smoke responsibly. Product availability and pricing shown are samples for demonstration purposes.</p>
+    </div>
+  </footer>
+
+  <script src="data.js"></script>
+  <script src="app.js"></script>
+  <script>
+    document.addEventListener("DOMContentLoaded", () => {
+      renderProducts("featured-grid", PRODUCTS.filter((p) => p.featured));
+      renderReviews("reviews-rail");
+      const rail = document.getElementById("reviews-rail");
+      const step = () => rail.querySelector(".review").offsetWidth + 18;
+      document.getElementById("rail-prev").addEventListener("click", () => rail.scrollBy({ left: -step(), behavior: "smooth" }));
+      document.getElementById("rail-next").addEventListener("click", () => rail.scrollBy({ left: step(), behavior: "smooth" }));
+    });
+  </script>
+  <div class="demo-tag">Concept demo — not the shop's official site</div>
+</body>
+</html>
